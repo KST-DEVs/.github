@@ -1,6 +1,6 @@
 # 👋 Hola, somos KST-DEVs
 
-Equipo de desarrollo de software de **Lambayeque, Perú** 🇵🇪.
+Equipo de desarrollo de software enfocado en crear soluciones digitales de calidad.
 Creamos aplicaciones web a medida para negocios: sistemas de gestión, SaaS, APIs y más.
 
 ---
