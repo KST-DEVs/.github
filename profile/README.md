@@ -1,11 +1,38 @@
 # 👋 Hola, somos KST-DEVs
 
-Equipo de desarrollo de software enfocado en crear soluciones digitales de calidad.
-Creamos aplicaciones web a medida para negocios: sistemas de gestión, SaaS, APIs y más.
+Creamos **SaaS, ERP y software a medida** para pymes y empresas.
+En el camino compartimos las herramientas que desarrollamos, y **elegimos la mejor tecnología para cada caso**: no nos casamos con un lenguaje.
 
 ---
 
+## 🧩 Qué hacemos
+
+| | Qué es | Para quién |
+|---|---|---|
+| ☁️ **SaaS** | Productos propios por suscripción, listos para usar | Negocios que quieren empezar rápido |
+| 🏢 **ERP** | Sistemas de gestión: ventas, inventario, compras, reportes | Pymes y empresas que quieren ordenar su operación |
+| 🛠️ **A medida** | Software diseñado según el proceso de cada cliente | Empresas con necesidades propias |
+
+## 🚀 En camino
+
+| Producto | Descripción |
+|---|---|
+| 🖥️ **Multiconsola** | Herramienta de consola desarrollada en Rust |
+| 🎓 **Plataforma para estudiantes** | Web pensada para el día a día de los estudiantes |
+
+## 🧰 Herramientas abiertas
+
+Lo que construimos para nuestros proyectos y compartimos con la comunidad:
+
+| Herramienta | Descripción | Estado |
+|---|---|---|
+| [kst-ui-kit](https://github.com/KST-DEVs/kst-ui-kit) | Kit de componentes UI reutilizables (React + Tailwind) | 🚧 En desarrollo |
+
+> También desarrollamos proyectos privados para clientes reales.
+
 ## 🛠️ Con qué trabajamos
+
+Estas son las que más usamos hoy; para cada proyecto elegimos la que mejor encaja.
 
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -14,14 +41,6 @@ Creamos aplicaciones web a medida para negocios: sistemas de gestión, SaaS, API
 ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white)
-
-## 📂 Proyectos
-
-| Proyecto | Descripción | Estado |
-|---|---|---|
-| [kst-ui-kit](https://github.com/KST-DEVs/kst-ui-kit) | Kit de componentes UI reutilizables (React + Tailwind) | 🚧 En desarrollo |
-
-> Además, desarrollamos proyectos privados para clientes reales.
 
 ## 👥 Equipo
 
@@ -32,7 +51,10 @@ Creamos aplicaciones web a medida para negocios: sistemas de gestión, SaaS, API
 | <img src="https://github.com/richardpdavisj.png" width="40"> | Richard Davis | [@richardpdavisj](https://github.com/richardpdavisj) |
 | <img src="https://github.com/sagomesthais.png" width="40"> | Thais | [@sagomesthais](https://github.com/sagomesthais) |
 
+## 📬 Contacto
+
+¿Tienes un proyecto en mente? Escríbenos a **kstdevs.notify@gmail.com**
+
 ---
 
 ⭐ Si te gusta nuestro trabajo, ¡dale una estrella a nuestros repos!
-
