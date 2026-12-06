@@ -1,7 +1,7 @@
 # 👋 Hola, somos KST-DEVs
 
-Creamos **SaaS, ERP y software a medida** para pymes y empresas.
-En el camino compartimos las herramientas que desarrollamos, y **elegimos la mejor tecnología para cada caso**: no nos casamos con un lenguaje.
+Somos un equipo de cuatro desarrolladores que convierte procesos de negocio en software simple de usar.
+Trabajamos cerca de cada cliente: entendemos cómo opera su empresa antes de escribir una línea de código.
 
 ---
 
