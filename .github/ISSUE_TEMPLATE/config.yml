@@ -1,0 +1,2 @@
+# Obliga a usar una plantilla (no se permiten issues en blanco)
+blank_issues_enabled: false

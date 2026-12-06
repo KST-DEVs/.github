@@ -1,0 +1,79 @@
+name: 📋 Historia de usuario
+description: Nueva funcionalidad, contada desde el punto de vista de quien la usa.
+title: "HU-XXX · "
+labels: ["historia"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Completa la historia en formato **Como… quiero… para…**.
+        Cambia `HU-XXX` del título por el número que corresponda.
+
+  - type: input
+    id: como
+    attributes:
+      label: Como…
+      description: ¿Quién la usa? (rol)
+      placeholder: administrador
+    validations:
+      required: true
+
+  - type: input
+    id: quiero
+    attributes:
+      label: Quiero…
+      description: ¿Qué necesita hacer?
+      placeholder: crear roles con permisos por módulo
+    validations:
+      required: true
+
+  - type: input
+    id: para
+    attributes:
+      label: Para…
+      description: ¿Para qué le sirve?
+      placeholder: controlar qué puede hacer cada usuario
+    validations:
+      required: true
+
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Criterios de aceptación
+      description: Qué tiene que cumplirse para darla por terminada.
+      value: |
+        - [ ]
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+
+  - type: dropdown
+    id: prioridad
+    attributes:
+      label: Prioridad
+      options:
+        - M · Debe tener (Must)
+        - S · Debería tener (Should)
+        - C · Podría tener (Could)
+        - W · No por ahora (Won't)
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: alcance
+    attributes:
+      label: Alcance técnico
+      options:
+        - label: Backend
+        - label: Frontend
+        - label: Base de datos o migración
+        - label: Permisos y seguridad
+        - label: Pruebas
+        - label: Documentación
+
+  - type: textarea
+    id: notas
+    attributes:
+      label: Notas, diseño o dependencias
+      description: Capturas, enlaces a diseños, HU de las que depende…
