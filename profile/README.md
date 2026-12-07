@@ -26,7 +26,7 @@ Lo que construimos para nuestros proyectos y compartimos con la comunidad:
 
 | Herramienta | Descripción | Estado |
 |---|---|---|
-| [kst-ui-kit](https://github.com/KST-DEVs/kst-ui-kit) | Kit de componentes UI reutilizables (React + Tailwind) | 🚧 En desarrollo |
+| [kst-ui-kit](https://github.com/KST-DEVs/kst-ui-kit) | Plantilla, componentes y 3 temas en React + TypeScript + Tailwind · [Storybook en vivo](https://kst-devs.github.io/kst-ui-kit/) · [Tablero](https://github.com/orgs/KST-DEVs/projects/4) | 🚧 Sprint 02 |
 
 > También desarrollamos proyectos privados para clientes reales.
 
