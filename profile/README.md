@@ -49,7 +49,7 @@ Estas son las que más usamos hoy; para cada proyecto elegimos la que mejor enca
 | <img src="https://github.com/bvasquezkeysije.png" width="40"> | Keysi Bardales | [@bvasquezkeysije](https://github.com/bvasquezkeysije) |
 | <img src="https://github.com/maycolsalva.png" width="40"> | Maycol Agurto | [@maycolsalva](https://github.com/maycolsalva) |
 | <img src="https://github.com/richardpdavisj.png" width="40"> | Richard Davis | [@richardpdavisj](https://github.com/richardpdavisj) |
-| <img src="https://github.com/sagomesthais.png" width="40"> | Thais | [@sagomesthais](https://github.com/sagomesthais) |
+| <img src="https://github.com/sagomesthais.png" width="40"> | Thais Gomes | [@sagomesthais](https://github.com/sagomesthais) |
 
 ## 📬 Contacto
 
