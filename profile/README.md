@@ -26,7 +26,7 @@ Lo que construimos para nuestros proyectos y compartimos con la comunidad:
 
 | Herramienta | Qué es | Enlaces | Versión |
 |---|---|---|---|
-| [kst-ui-kit](https://github.com/KST-DEVs/kst-ui-kit) | Plantilla, componentes y 3 temas en React + TypeScript + Tailwind | [Demo en vivo](https://kst-devs.github.io/kst-ui-kit/) · [Instalación](https://github.com/KST-DEVs/kst-ui-kit#instalar) · [Tablero del proyecto](https://github.com/orgs/KST-DEVs/projects/4) | <img src="icons/check-circle.svg" width="16" height="16" alt="" /> [v1.0.0 publicada](https://github.com/KST-DEVs/kst-ui-kit/releases/tag/v1.0.0) |
+| [kst-ui-kit](https://github.com/KST-DEVs/kst-ui-kit) | Plantilla, componentes y 3 temas en React + TypeScript + Tailwind | [Ver versión 1.0.0](https://kst-devs.github.io/kst-ui-kit/) · [Instalación](https://github.com/KST-DEVs/kst-ui-kit#instalar) · [Tablero del proyecto](https://github.com/orgs/KST-DEVs/projects/4) | <img src="icons/check-circle.svg" width="16" height="16" alt="" /> [v1.0.0 publicada](https://github.com/KST-DEVs/kst-ui-kit/releases/tag/v1.0.0) |
 
 > También desarrollamos proyectos privados para clientes reales.
 
