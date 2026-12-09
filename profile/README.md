@@ -1,36 +1,36 @@
-# 👋 Hola, somos KST-DEVs
+# <img src="icons/wave.svg" width="26" height="26" alt="" /> Hola, somos KST-DEVs
 
 Somos un equipo de cuatro desarrolladores que convierte procesos de negocio en software simple de usar.
 Trabajamos cerca de cada cliente: entendemos cómo opera su empresa antes de escribir una línea de código.
 
 ---
 
-## 🧩 Qué hacemos
+## <img src="icons/puzzle.svg" width="22" height="22" alt="" /> Qué hacemos
 
 | | Qué es | Para quién |
 |---|---|---|
-| ☁️ **SaaS** | Productos propios por suscripción, listos para usar | Negocios que quieren empezar rápido |
-| 🏢 **ERP** | Sistemas de gestión: ventas, inventario, compras, reportes | Pymes y empresas que quieren ordenar su operación |
-| 🛠️ **A medida** | Software diseñado según el proceso de cada cliente | Empresas con necesidades propias |
+| <img src="icons/cloud.svg" width="18" height="18" alt="" /> **SaaS** | Productos propios por suscripción, listos para usar | Negocios que quieren empezar rápido |
+| <img src="icons/building.svg" width="18" height="18" alt="" /> **ERP** | Sistemas de gestión: ventas, inventario, compras, reportes | Pymes y empresas que quieren ordenar su operación |
+| <img src="icons/wrench.svg" width="18" height="18" alt="" /> **A medida** | Software diseñado según el proceso de cada cliente | Empresas con necesidades propias |
 
-## 🚀 En camino
+## <img src="icons/rocket.svg" width="22" height="22" alt="" /> En camino
 
 | Producto | Descripción |
 |---|---|
-| 🖥️ **Multiconsola** | Herramienta de consola desarrollada en Rust |
-| 🎓 **Plataforma para estudiantes** | Web pensada para el día a día de los estudiantes |
+| <img src="icons/monitor.svg" width="18" height="18" alt="" /> **Multiconsola** | Herramienta de consola desarrollada en Rust |
+| <img src="icons/graduation-cap.svg" width="18" height="18" alt="" /> **Plataforma para estudiantes** | Web pensada para el día a día de los estudiantes |
 
-## 🧰 Herramientas abiertas
+## <img src="icons/toolbox.svg" width="22" height="22" alt="" /> Herramientas abiertas
 
 Lo que construimos para nuestros proyectos y compartimos con la comunidad:
 
 | Herramienta | Qué es | Enlaces | Versión |
 |---|---|---|---|
-| [kst-ui-kit](https://github.com/KST-DEVs/kst-ui-kit) | Plantilla, componentes y 3 temas en React + TypeScript + Tailwind | [Demo en vivo](https://kst-devs.github.io/kst-ui-kit/) · [Instalación](https://github.com/KST-DEVs/kst-ui-kit#instalar) · [Tablero del proyecto](https://github.com/orgs/KST-DEVs/projects/4) | [✅ v1.0.0 publicada](https://github.com/KST-DEVs/kst-ui-kit/releases/tag/v1.0.0) |
+| [kst-ui-kit](https://github.com/KST-DEVs/kst-ui-kit) | Plantilla, componentes y 3 temas en React + TypeScript + Tailwind | [Demo en vivo](https://kst-devs.github.io/kst-ui-kit/) · [Instalación](https://github.com/KST-DEVs/kst-ui-kit#instalar) · [Tablero del proyecto](https://github.com/orgs/KST-DEVs/projects/4) | <img src="icons/check-circle.svg" width="16" height="16" alt="" /> [v1.0.0 publicada](https://github.com/KST-DEVs/kst-ui-kit/releases/tag/v1.0.0) |
 
 > También desarrollamos proyectos privados para clientes reales.
 
-## 🛠️ Con qué trabajamos
+## <img src="icons/wrench.svg" width="22" height="22" alt="" /> Con qué trabajamos
 
 Estas son las que más usamos hoy; para cada proyecto elegimos la que mejor encaja.
 
@@ -42,7 +42,7 @@ Estas son las que más usamos hoy; para cada proyecto elegimos la que mejor enca
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white)
 
-## 👥 Equipo
+## <img src="icons/users.svg" width="22" height="22" alt="" /> Equipo
 
 | | Integrante | GitHub |
 |---|---|---|
@@ -51,10 +51,10 @@ Estas son las que más usamos hoy; para cada proyecto elegimos la que mejor enca
 | <img src="https://github.com/richardpdavisj.png" width="40"> | Richard Davis | [@richardpdavisj](https://github.com/richardpdavisj) |
 | <img src="https://github.com/sagomesthais.png" width="40"> | Thais Gomes | [@sagomesthais](https://github.com/sagomesthais) |
 
-## 📬 Contacto
+## <img src="icons/mail.svg" width="22" height="22" alt="" /> Contacto
 
 ¿Tienes un proyecto en mente? Escríbenos a **kstdevs.notify@gmail.com**
 
 ---
 
-⭐ Si te gusta nuestro trabajo, ¡dale una estrella a nuestros repos!
+<img src="icons/star.svg" width="18" height="18" alt="" /> Si te gusta nuestro trabajo, ¡dale una estrella a nuestros repos!
