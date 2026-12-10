@@ -1,3 +1,5 @@
+![Banner de KST-DEVs](./assets/banner.svg)
+
 # <img src="icons/wave.svg" width="26" height="26" alt="" /> Hola, somos KST-DEVs
 
 Somos un equipo de cuatro desarrolladores que convierte procesos de negocio en software simple de usar.
