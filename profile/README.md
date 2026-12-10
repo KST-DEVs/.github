@@ -24,9 +24,9 @@ Trabajamos cerca de cada cliente: entendemos cómo opera su empresa antes de esc
 
 Lo que construimos para nuestros proyectos y compartimos con la comunidad:
 
-| Herramienta | Qué es | Ver en línea | Enlaces | Versión |
-|---|---|---|---|---|
-| [kst-ui-kit](https://github.com/KST-DEVs/kst-ui-kit) | Plantilla, componentes y 3 temas en React + TypeScript + Tailwind | [Ver versión](https://kst-devs.github.io/kst-ui-kit/) | [Instalación](https://github.com/KST-DEVs/kst-ui-kit#instalar) · [Tablero del proyecto](https://github.com/orgs/KST-DEVs/projects/4) | <img src="icons/check-circle.svg" width="16" height="16" alt="" /> [v1.0.0 publicada](https://github.com/KST-DEVs/kst-ui-kit/releases/tag/v1.0.0) |
+| Herramienta | Qué es | Ver en línea | Versión |
+|---|---|---|---|
+| [kst-ui-kit](https://github.com/KST-DEVs/kst-ui-kit) | Plantilla, componentes y 3 temas en React + TypeScript + Tailwind | [Ver versión](https://kst-devs.github.io/kst-ui-kit/) | <img src="icons/check-circle.svg" width="16" height="16" alt="" /> [v1.0.0 publicada](https://github.com/KST-DEVs/kst-ui-kit/releases/tag/v1.0.0)<br>[Instalación](https://github.com/KST-DEVs/kst-ui-kit#instalar) |
 
 > También desarrollamos proyectos privados para clientes reales.
 
