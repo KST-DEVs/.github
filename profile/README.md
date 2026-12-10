@@ -1,13 +1,13 @@
 ![Banner de KST-DEVs](./assets/banner.svg)
 
-# <img src="icons/wave.svg" width="26" height="26" alt="" /> Hola, somos KST-DEVs
+# 👋 Hola, somos KST-DEVs
 
 Somos un equipo de cuatro desarrolladores que convierte procesos de negocio en software simple de usar.
 Trabajamos cerca de cada cliente: entendemos cómo opera su empresa antes de escribir una línea de código.
 
 ---
 
-## <img src="icons/puzzle.svg" width="22" height="22" alt="" /> Qué hacemos
+## 🧩 Qué hacemos
 
 | | Qué es | Para quién |
 |---|---|---|
@@ -15,14 +15,14 @@ Trabajamos cerca de cada cliente: entendemos cómo opera su empresa antes de esc
 | <img src="icons/building.svg" width="18" height="18" alt="" /> **ERP** | Sistemas de gestión: ventas, inventario, compras, reportes | Pymes y empresas que quieren ordenar su operación |
 | <img src="icons/wrench.svg" width="18" height="18" alt="" /> **A medida** | Software diseñado según el proceso de cada cliente | Empresas con necesidades propias |
 
-## <img src="icons/rocket.svg" width="22" height="22" alt="" /> En camino
+## 🚀 En camino
 
 | Producto | Descripción |
 |---|---|
 | <img src="icons/monitor.svg" width="18" height="18" alt="" /> **Multiconsola** | Herramienta de consola desarrollada en Rust |
 | <img src="icons/graduation-cap.svg" width="18" height="18" alt="" /> **Plataforma para estudiantes** | Web pensada para el día a día de los estudiantes |
 
-## <img src="icons/toolbox.svg" width="22" height="22" alt="" /> Herramientas abiertas
+## 🧰 Herramientas abiertas
 
 Lo que construimos para nuestros proyectos y compartimos con la comunidad:
 
@@ -32,7 +32,7 @@ Lo que construimos para nuestros proyectos y compartimos con la comunidad:
 
 > También desarrollamos proyectos privados para clientes reales.
 
-## <img src="icons/wrench.svg" width="22" height="22" alt="" /> Con qué trabajamos
+## 🛠️ Con qué trabajamos
 
 Estas son las que más usamos hoy; para cada proyecto elegimos la que mejor encaja.
 
@@ -44,7 +44,7 @@ Estas son las que más usamos hoy; para cada proyecto elegimos la que mejor enca
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white)
 
-## <img src="icons/users.svg" width="22" height="22" alt="" /> Equipo
+## 👥 Equipo
 
 | | Integrante | GitHub |
 |---|---|---|
@@ -53,7 +53,7 @@ Estas son las que más usamos hoy; para cada proyecto elegimos la que mejor enca
 | <img src="https://github.com/richardpdavisj.png" width="40"> | Richard Davis | [@richardpdavisj](https://github.com/richardpdavisj) |
 | <img src="https://github.com/sagomesthais.png" width="40"> | Thais Gomes | [@sagomesthais](https://github.com/sagomesthais) |
 
-## <img src="icons/mail.svg" width="22" height="22" alt="" /> Contacto
+## 📬 Contacto
 
 ¿Tienes un proyecto en mente? Escríbenos a **kstdevs.notify@gmail.com**
 
